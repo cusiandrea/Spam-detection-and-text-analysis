@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+imbalanced-learn
+nltk
+spacy
+gensim
+scipy
+tensorflow
+jupyter
+notebook
+
